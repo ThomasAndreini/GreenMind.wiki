@@ -1,0 +1,2 @@
+# Welcome to the GrowerAssistant wiki!
+On these pages you can find soon information about the project, the philosophy and guides on why and how to use the system and the technical specifications to be able to contribute to the project. Enjoy the reading!
