@@ -39,3 +39,5 @@ Install node red with this script:
 
 `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
 
+Type y for install node red and node.js and type y again for install Rapberry Pi nodes
+
