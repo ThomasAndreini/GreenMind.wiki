@@ -21,7 +21,8 @@ After process is finished close Raspberry Pi imager, write an empty text file na
 
 ![](https://cdn.mos.cms.futurecdn.net/vszT3tgmZHkcyRibiQgDaW-970-80.jpg)
 
-Remove your micro sd from computer and insert in Raspberry pi, then power on it.
+### Raspberry pi set
+Remove your micro sd from computer and insert in Raspberry pi, plug ethernet cable and power plug.
 Aftes few minutes (depend what Raspberry Pi model you use), you can connect via ssh, insert address "raspberrypi", user "pi" and password "raspberry", after log in remember to change password via passwd command!
 Grower Assistan work strictly with time, so is more important to set your local time, change it with this command:
 `sudo raspi-config`
