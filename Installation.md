@@ -11,7 +11,7 @@ You need these items:
 ![](https://www.raspberryitalia.it/wp-content/uploads/2019/01/modulo-rel-a-1-canale-5-v-per-arduino-raspberry-pi-pic-avr-arm-mcu.jpg)
 
 
-### Prepare micro SD:
+### Prepare micro SD
 Download Raspberry pi OS light, you can donwload Raspberrypi imager [here](https://www.raspberrypi.com/software/), install Raspberrypi imager, plug your micro SD in your computer and open Raspberrypi imager.
 
 ![](https://assets.raspberrypi.com/static/md-bfd602be71b2c1099b91877aed3b41f0.png)
@@ -39,5 +39,9 @@ Install node red with this script:
 
 `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
 
-Type y for install node red and node.js and type y again for install Rapberry Pi nodes
+Type y for install node red and node.js and type y again for install Rapberry Pi nodes, when installation is finish made node red run on startup:
+
+`sudo systemctl enable nodered.service`
+
+
 
