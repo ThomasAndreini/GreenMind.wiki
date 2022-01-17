@@ -59,7 +59,7 @@ and enter on it
 
 download file project json
 
-`wget https://raw.githubusercontent.com/ThomasAndreini/GrowerAssistant/master/growerassistant.json`
+`wget https://raw.githubusercontent.com/ThomasAndreini/GrowerAssistant/dev/growerassistant.json`
 
 open settings.js configuration file of Node Red
 
@@ -110,6 +110,12 @@ and type this for install extra nodes
 `npm install node-red-dashboard`
 
 `npm install node-red-node-sqlite`
+
+`npm install node-red-contrib-ui-timelines-chart`
+
+`npm install node-red-node-ui-table`
+
+`npm install node-red-node-pi-gpio`
 
 Don't worry about warn and go ahead, it's finally time to start Node Red:
 
