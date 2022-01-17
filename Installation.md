@@ -61,7 +61,7 @@ and enter on it
 
 download file project json
 
-`wget https://raw.githubusercontent.com/ThomasAndreini/GrowerAssistant/dev/growerassistant.json`
+`wget https://raw.githubusercontent.com/ThomasAndreini/GrowerAssistant/master/growerassistant.json`
 
 open settings.js configuration file of Node Red
 
