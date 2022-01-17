@@ -43,5 +43,81 @@ Type y for install node red and node.js and type y again for install Rapberry Pi
 
 `sudo systemctl enable nodered.service`
 
+Now open and close Node Red:
+
+`node-red-start`
+
+`node-red-stop`
+
+Create a folder in the home called GrowerAssistant:
+
+`mkdir /home/pi/GrowerAssistant`
+
+and enter on it
+
+`cd /home/pi/GrowerAssistant`
+
+download file project json
+
+`wget https://raw.githubusercontent.com/ThomasAndreini/GrowerAssistant/master/growerassistant.json`
+
+open settings.js configuration file of Node Red
+
+`nano /home/pi/.node-red/settings.js`
+
+search this line
+
+`/** Context Storage
+      * The following property can be used to enable context storage. The configuration
+      * provided here will enable file-based context that flushes to disk every 30 seconds.
+      * Refer to the documentation for further options: https://nodered.org/docs/api/context/
+      */
+     //contextStorage: {
+     //    default: {
+     //        module:"localfilesystem"
+     //    },
+     //},`
+
+and remove slash comment, the text must be like this:
+
+`/** Context Storage
+      * The following property can be used to enable context storage. The configuration
+      * provided here will enable file-based context that flushes to disk every 30 seconds.
+      * Refer to the documentation for further options: https://nodered.org/docs/api/context/
+      */
+     contextStorage: {
+         default: {
+             module:"localfilesystem"
+         },
+     },`
+
+go in upper page and find this:
+
+`flowFile: 'flows.json',`
+
+replace with this:
+
+`flowFile: '/home/pi/GrowerAssistant/growerassistant.json',`
+
+now press Ctrl+O, Enter, Crtl+X, Enter to save and exit.
+
+It's time to install extra nodes, go in to node red folder
+
+`cd /home/pi/.node.red`
+
+and type this for install extra nodes
+
+`npm install node-red-dashboard`
+
+`npm install node-red-node-sqlite`
+
+Don't worry about warn and go ahead, it's finally time to start Node Red:
+
+`node-red-start`
+
+Check if there are some error, if not you can exit to debug by press Ctrl + C, log in the webpage using your browser at index
+
+
+
 
 
