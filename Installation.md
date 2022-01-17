@@ -47,6 +47,8 @@ Now open and close Node Red:
 
 `node-red-start`
 
+Wait until Node Red is started, then press Ctrl + C to exit from Node Red console and type
+
 `node-red-stop`
 
 Create a folder in the home called GrowerAssistant:
