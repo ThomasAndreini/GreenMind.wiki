@@ -51,11 +51,11 @@ Now open and close Node Red:
 
 Create a folder in the home called GrowerAssistant:
 
-`mkdir /home/pi/GrowerAssistant`
+`mkdir /home/pi/growerassistant`
 
 and enter on it
 
-`cd /home/pi/GrowerAssistant`
+`cd /home/pi/growerassistant`
 
 download file project json
 
