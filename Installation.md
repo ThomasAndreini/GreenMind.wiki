@@ -97,7 +97,7 @@ go in upper page and find this:
 
 replace with this:
 
-`flowFile: '/home/pi/GrowerAssistant/growerassistant.json',`
+`flowFile: '/home/pi/growerassistant/growerassistant.json',`
 
 now press Ctrl+O, Enter, Crtl+X, Enter to save and exit.
 
